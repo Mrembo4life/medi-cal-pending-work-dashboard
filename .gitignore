@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# macOS files
+.DS_Store
+
+# Local environment and secrets
+.env
+.streamlit/secrets.toml
+
+# VS Code settings
+.vscode/
